@@ -1,0 +1,14 @@
+A-BASIC MATHS
+01_problem.cpp is regarding reversing a int;
+02_problem.cpp is regarding checking int is Palindrome or not;
+03_problem.cpp is regarding max digit of a int (like in 294 9 is max digit );
+04_problem.cpp is regarding factorial ;
+05_problem.cpp is regarding armstrong number
+
+B-BASIC OF ARRAYS
+06_problem.cpp is regarding sum of all elements of an array;
+07_problem.cpp is regarding no of odd num in an array;
+08_problem.cpp is regarding checking array is sorted or not;
+09_problem.cpp is regarding reversing an array;
+
+                        
